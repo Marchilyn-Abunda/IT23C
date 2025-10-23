@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Marcella — Portfolio</title>
+  <meta name="description" content="Portfolio of Marcella — Information Technology Instructor. Projects, resume, and contact." />
+  <style>
+    /* Minimal, responsive styling */
+    :root {
+      --max-width: 900px;
+      --accent: #0b74de;
+      --muted: #666;
+      --gap: 1rem;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    body {
+      margin: 0;
+      padding: 1rem;
+      display: flex;
+      justify-content: center;
+      background: #f7f9fb;
+      color: #111;
+      line-height: 1.5;
+    }
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      background: white;
+      padding: 1.25rem;
+      box-shadow: 0 6px 20px rgba(20,20,40,0.06);
+      border-radius: 8px;
+    }
+    header {
+      display: flex;
+      gap: var(--gap);
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      margin-bottom: 0.75rem;
+    }
+    .brand {
+      display: flex;
+      gap: 0.75rem;
+      align-items: center;
+    }
+    .avatar {
+      width:56px; height:56px; border-radius: 8px; background:#ddd; display:inline-block;
+    }
+    nav a {
+      margin-left: 0.8rem;
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    main {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+    .hero {
+      padding: 0.75rem;
+      border-radius: 6px;
+      background: linear-gradient(180deg,#fff,#fbfdff);
+      box-shadow: 0 1px 0 rgba(0,0,0,0.03) inset;
+    }
+    .projects {
+      display: grid;
+      gap: 0.75rem;
+    }
+    .project {
+      border: 1px solid #eef3fb;
+      padding: 0.8rem;
+      border-radius: 6px;
+    }
+    .project h3 { margin: 0 0 0.25rem 0; }
+    .skills {
+      display:flex;
+      gap:0.5rem;
+      flex-wrap:wrap;
+    }
+    .skill { background:#eef6ff; padding:0.25rem 0.5rem; border-radius:999px; font-size:0.85rem; color:var(--muted) }
+    aside {
+      padding: 0.8rem;
+      border-radius: 6px;
+      background: #fffaf0;
+      border: 1px solid #fff0d6;
+    }
+    footer {
+      margin-top: 1rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap: 1rem;
+      flex-wrap:wrap;
+    }
+
+    /* Responsive layout for larger screens */
+    @media (min-width:720px) {
+      main {
+        grid-template-columns: 2fr 1fr;
+        gap: 1rem;
+      }
+      .projects { gap: 1rem; }
+    }
+
+    /* Utility */
+    .muted { color: var(--muted); font-size: 0.95rem; }
+    a.button {
+      background: var(--accent);
+      color: white;
+      padding: 0.45rem 0.6rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="container" role="main">
+    <header>
+      <div class="brand">
+        <span class="avatar" aria-hidden="true"></span>
+        <div>
+          <h1 style="margin:0; font-size:1.15rem;">Marcella</h1>
+          <p class="muted" style="margin:0;">Information Technology Instructor — MSIT (in progress)</p>
+        </div>
+      </div>
+
+      <nav aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact" class="button">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Primary column -->
+      <section>
+        <section class="hero" id="about" aria-labelledby="about-heading">
+          <h2 id="about-heading">About</h2>
+          <p>
+            Instructor and developer focused on practical, student-centered learning. I design hands-on activities for programming and databases, with an interest in software that supports teaching workflows.
+          </p>
+          <p class="muted">Quick facts: Java • SQL • Web Dev • Agile • Thesis in MSIT</p>
+        </section>
+
+        <section id="projects" aria-labelledby="projects-heading">
+          <h2 id="projects-heading" style="margin-top:0.5rem;">Selected projects</h2>
+          <div class="projects" role="list">
+            <article class="project" role="listitem" aria-labelledby="p1">
+              <h3 id="p1">Student Code Evaluator</h3>
+              <p class="muted">A tool to automatically run tests on student submissions and generate feedback summaries.</p>
+              <p><strong>Tech:</strong> Java, JDBC, Docker</p>
+            </article>
+
+            <article class="project" role="listitem" aria-labelledby="p2">
+              <h3 id="p2">SQL Challenge Platform</h3>
+              <p class="muted">Pre-populated database exercises with graded outputs and timed contests for students.</p>
+              <p><strong>Tech:</strong> PostgreSQL, Node.js, Express</p>
+            </article>
+
+            <article class="project" role="listitem" aria-labelledby="p3">
+              <h3 id="p3">Portfolio Template (this site)</h3>
+              <p class="muted">Semantic HTML portfolio with accessibility and responsive layout.</p>
+              <p><strong>Tech:</strong> HTML5, CSS, ARIA</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="resume" style="margin-top:0.8rem;" aria-labelledby="resume-heading">
+          <h2 id="resume-heading">Resume (brief)</h2>
+          <ul>
+            <li><strong>Education:</strong> B.S. in IT — currently MSIT candidate</li>
+            <li><strong>Teaching:</strong> Intro to Programming, Advanced DB Systems</li>
+            <li><strong>Skills:</strong>
+              <span class="skills" aria-hidden="false">
+                <span class="skill">Java</span>
+                <span class="skill">SQL</span>
+                <span class="skill">JavaScript</span>
+                <span class="skill">HTML & CSS</span>
+                <span class="skill">Agile</span>
+              </span>
+            </li>
+          </ul>
+        </section>
+      </section>
+
+      <!-- Sidebar column -->
+      <aside aria-labelledby="side-heading">
+        <h3 id="side-heading">Contact</h3>
+        <p class="muted">Email: <a href="mailto:you@example.com">you@example.com</a></p>
+
+        <h4 style="margin-top:0.6rem;">Availability</h4>
+        <p class="muted">Open to collaborations, guest lectures, and student mentorship.</p>
+
+        <figure style="margin:0.6rem 0 0 0;">
+          <img src="" alt="Screenshot or thumbnail of a project" style="width:100%; border-radius:6px; background:#eee; min-height:80px;" />
+          <figcaption class="muted">Replace this with a project image.</figcaption>
+        </figure>
+
+        <address style="font-style:normal; margin-top:0.6rem;">
+          <strong>Office</strong><br />
+          Tankulan, Manolo Fortich, Bukidnon<br />
+        </address>
+      </aside>
+    </main>
+
+    <footer>
+      <div>© <time datetime="2025">2025</time> Marcella</div>
+      <div class="muted">Built with semantic HTML • Accessible • Responsive</div>
+    </footer>
+  </div>
+</body>
+</html>
